@@ -1,0 +1,409 @@
+<!DOCTYPE html><html lang="zh-TW"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>瘋夏猩球 · 我的清單</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="eca9a9838e408306===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-coral': '#E76F51',
+        'light-primary': '#005EA3',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0077CC',
+        'light-on-primary-container': '#FDFCFF',
+        'light-secondary': '#006D3D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#97F3B5',
+        'light-on-secondary-container': '#047240',
+        'light-tertiary': '#815100',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDDB8',
+        'light-on-tertiary-container': '#472A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#181C21',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#D7DAE1',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F3FB',
+        'light-surface-container': '#EBEEF5',
+        'light-surface-container-high': '#E6E8F0',
+        'light-surface-container-highest': '#E0E2EA',
+        'light-on-surface': '#181C21',
+        'light-surface-variant': '#DCE3F0',
+        'light-on-surface-variant': '#404752',
+        'light-outline': '#717783',
+        'light-outline-variant': '#C0C7D3',
+        'dark-primary': '#A1C9FF',
+        'dark-on-primary': '#00325A',
+        'dark-primary-container': '#0077CC',
+        'dark-on-primary-container': '#FDFCFF',
+        'dark-secondary': '#7ED99E',
+        'dark-on-secondary': '#00391D',
+        'dark-secondary-container': '#00703F',
+        'dark-on-secondary-container': '#94F0B2',
+        'dark-tertiary': '#FFB95F',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#A36700',
+        'dark-on-tertiary-container': '#FFFBFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101419',
+        'dark-on-background': '#E0E2EA',
+        'dark-surface': '#101419',
+        'dark-surface-dim': '#101419',
+        'dark-surface-bright': '#36393F',
+        'dark-surface-container-lowest': '#0B0E14',
+        'dark-surface-container-low': '#181C21',
+        'dark-surface-container': '#1C2025',
+        'dark-surface-container-high': '#272A30',
+        'dark-surface-container-highest': '#31353B',
+        'dark-on-surface': '#E0E2EA',
+        'dark-surface-variant': '#404752',
+        'dark-on-surface-variant': '#C0C7D3',
+        'dark-outline': '#8A919D',
+        'dark-outline-variant': '#404752',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:wght@400;700&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    body {
+      font-family: "Instrument Sans", "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+
+  <div class="max-w-md mx-auto min-h-screen bg-light-surface flex flex-col pb-24 relative">
+
+    <!-- Top App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface/95 px-page-margin pt-gutter-md pb-gutter-sm flex items-center justify-between border-b border-light-outline-variant/50">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBK9oAvU4X-8F0gcbJ1uj6FJe0opDsZM6ZHDrz5OAukKUK_SC0lU6hm6HRFoLwewHXIWoNJCPuuuSh86krZGhTLZcUllkp_76ewPNiBUj0FwuP6Wc5k2POT1-PRc_AsuXfYqYichDPumrDgaNuUMMVjVVxs_mJSwxOIqCOYdgMTC1955g--H4fa0-FBlzEQTV9AbhaMQN3XS-hVQQ3PAixZeAdx5DaUFJJ-L_UOKnCbF1Dd1mqb92Kv4v4" alt="瘋夏猩球 Logo" class="w-9 h-9 rounded-full object-cover bg-light-surface-container-lowest border border-light-outline-variant shadow-sm" data-stitch-original-src="89596ae26ece685d===../../uploads/logo-157d3e.png">
+        <div class="flex flex-col">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">我的清單</span>
+            <span id="header-count-pill" class="px-gutter-xs py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">2/6 已完成</span>
+          </div>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">收藏的沙巴美食、景點與行程</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../notifications/Notifications.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="通知中心" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change relative">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+          <span class="w-2 h-2 rounded-full bg-light-error absolute top-1.5 right-2"></span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-md flex flex-col gap-gutter-lg">
+
+      <!-- Filter Chips -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto pb-gutter-xs" role="group" aria-label="清單狀態篩選">
+        <button type="button" onclick="filterChecklist(&#39;all&#39;, this)" class="cl-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">全部 (6)</button>
+        <button type="button" onclick="filterChecklist(&#39;attraction&#39;, this)" class="cl-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm" data-design-text-token="label-sm">想去景點</button>
+        <button type="button" onclick="filterChecklist(&#39;food&#39;, this)" class="cl-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm" data-design-text-token="label-sm">必吃美食</button>
+        <button type="button" onclick="filterChecklist(&#39;culture&#39;, this)" class="cl-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm" data-design-text-token="label-sm">文化體驗</button>
+      </div>
+
+      <!-- Featured Trip Card -->
+      <section aria-label="目前沙巴行程" class="bg-light-surface-container-lowest rounded-md overflow-hidden shadow-sm border border-light-outline-variant">
+        <div class="relative h-36">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCWZ8mVB1-Ie08pKCRr_9ohc9JHFVf_f8Yq6G86TrkTn1rqW6S4vM6LpeNV1Lw6ysefUu6_p9rJzaN8SyNVWIiVjAQx_vpEeGcAXpOeqxrnEk1S3wCGOptIwPTmJZzcQZuv7czH6vpa4KcGgQNJn_7jkn51LT9T6FbP7rvsQRrNuYH60FIXFzDzNCP0a_RrgJCURSHT5ZSIlrTjfaAu3hjKyPI9ueHtzgu-b20l9pYdps2CzOAGQf35NalD" alt="沙巴 5天4夜行程封面" class="w-full h-full object-cover" data-stitch-original-src="03f4408d3d13600c===../../images/sabah_hero_sunset.jpg">
+          <div class="absolute inset-0 bg-gradient-to-r from-dark-surface/90 via-dark-surface/65 to-dark-surface/20 p-gutter-lg flex flex-col justify-between">
+            <div class="flex items-center justify-between">
+              <span class="px-gutter-sm py-0.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm" data-design-text-token="label-sm">規劃中</span>
+              <span class="font-mono text-mono-sm text-light-on-primary tabular-nums" data-design-text-token="mono-sm">5天4夜</span>
+            </div>
+            <div>
+              <h1 class="font-headline text-headline-md text-light-on-primary" data-design-text-token="headline-md">亞庇 + 仙本那風下之旅</h1>
+              <p class="font-body text-body-sm text-light-on-primary" data-design-text-token="body-sm">海島浮潛 · 加雅街覓食 · 神山牧場</p>
+            </div>
+          </div>
+        </div>
+        <div class="p-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">清單完成度</span>
+              <span id="progress-text" class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">33%</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+              <div id="progress-bar" class="h-full bg-light-secondary rounded-full transition-all duration-surface-enter" style="width: 33%;"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Checklist Items -->
+      <section aria-label="收藏清單列表" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">已收藏願望清單</h2>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">點擊左側圓圈勾選完成</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+
+          <!-- Checklist Item 1 (Checked) -->
+          <div data-cat="food" data-done="true" class="cl-item bg-light-surface-container-lowest rounded-md p-gutter-md border border-light-outline-variant shadow-sm flex items-center gap-gutter-md">
+            <button type="button" onclick="toggleDone(this)" aria-label="標記怡豐茶室叻沙為已完成" aria-pressed="true" class="w-6 h-6 rounded-full bg-light-secondary text-light-on-secondary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">check</span>
+            </button>
+            <a href="../detail/GayaStreetDetail.html" class="flex items-center gap-gutter-md flex-1 min-w-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJ_gx4BlrVtBOsA1za5KxG04qECwp25LGOKoYxOnPIewutYrFS3bDXxmY9sLGiEF1cpM7S4LQupQa72Rrk4TUg0ZbQGz_Vsem7b5PBYVdjBoWV_1tpxjehYNcdBj6__iCDI9rWmRVpHBXo90pUCbolWQHMZnRe32YtFBC90rvoFqdfSG2XLbiBaKaz8MQMJNLDXRkZIe40od-b_hlhrjBaDdSvLQIJXL6ovDED4B5fiBQrNogduEhBqOE" alt="怡豐茶室叻沙" class="w-14 h-14 rounded-sm object-cover shrink-0" data-stitch-original-src="fe9144347232c809===../../images/sabah_laksa_food.jpg">
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="px-gutter-xs py-0.5 rounded-sm bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm" data-design-text-token="label-sm">美食</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">D1 · 加雅街</span>
+                </div>
+                <h3 class="cl-title font-title text-title-md text-light-on-surface-variant line-through mt-0.5" data-design-text-token="title-md">怡豐茶室沙巴叻沙</h3>
+              </div>
+            </a>
+          </div>
+
+          <!-- Checklist Item 2 (Checked) -->
+          <div data-cat="attraction" data-done="true" class="cl-item bg-light-surface-container-lowest rounded-md p-gutter-md border border-light-outline-variant shadow-sm flex items-center gap-gutter-md">
+            <button type="button" onclick="toggleDone(this)" aria-label="標記丹絨亞路夕陽為已完成" aria-pressed="true" class="w-6 h-6 rounded-full bg-light-secondary text-light-on-secondary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">check</span>
+            </button>
+            <a href="../events/CulturalEvents.html" class="flex items-center gap-gutter-md flex-1 min-w-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCWZ8mVB1-Ie08pKCRr_9ohc9JHFVf_f8Yq6G86TrkTn1rqW6S4vM6LpeNV1Lw6ysefUu6_p9rJzaN8SyNVWIiVjAQx_vpEeGcAXpOeqxrnEk1S3wCGOptIwPTmJZzcQZuv7czH6vpa4KcGgQNJn_7jkn51LT9T6FbP7rvsQRrNuYH60FIXFzDzNCP0a_RrgJCURSHT5ZSIlrTjfaAu3hjKyPI9ueHtzgu-b20l9pYdps2CzOAGQf35NalD" alt="丹絨亞路夕陽" class="w-14 h-14 rounded-sm object-cover shrink-0" data-stitch-original-src="03f4408d3d13600c===../../images/sabah_hero_sunset.jpg">
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="px-gutter-xs py-0.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">景點</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">D1 · 17:30</span>
+                </div>
+                <h3 class="cl-title font-title text-title-md text-light-on-surface-variant line-through mt-0.5" data-design-text-token="title-md">丹絨亞路海灘夕陽</h3>
+              </div>
+            </a>
+          </div>
+
+          <!-- Checklist Item 3 (Pending) -->
+          <div data-cat="food" data-done="false" class="cl-item bg-light-surface-container-lowest rounded-md p-gutter-md border border-light-outline-variant shadow-sm flex items-center gap-gutter-md">
+            <button type="button" onclick="toggleDone(this)" aria-label="標記大茄來奶油老虎蝦為已完成" aria-pressed="false" class="w-6 h-6 rounded-full border-2 border-light-outline bg-transparent text-transparent flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">check</span>
+            </button>
+            <a href="../detail/SeafoodDetail.html" class="flex items-center gap-gutter-md flex-1 min-w-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCs766ovsu2sfxh1Rq1suLyFvCycuXKYoy2KkV-7olP7eJQCZUDrkf6abhJwiS4S18oTNnKLRDJnx3Utl3Lf_TDb0pcGKHpta4J3AzLrclzWxcJ0aNF76BgGTJDT4uVwodWV7hd7LcgDa5Uy7CVUOtCTwhSaXp0SSxLWLIn01oriTwgBWLGJYG76cY1ZpGSe7sw7qq8L4B3d5WKLLHYrDjv9LEOGjzde3Y6Vp_MCy337ahfdD_tYXIsme6wKKnQU7hJswg" alt="大茄來海鮮夜市" class="w-14 h-14 rounded-sm object-cover shrink-0" data-stitch-original-src="861dca71d248cec1===../../images/sabah_seafood_nightmarket.jpg">
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="px-gutter-xs py-0.5 rounded-sm bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm" data-design-text-token="label-sm">美食</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">D1 · 晚餐</span>
+                </div>
+                <h3 class="cl-title font-title text-title-md text-light-on-surface mt-0.5" data-design-text-token="title-md">大茄來濕奶油老虎蝦</h3>
+              </div>
+            </a>
+          </div>
+
+          <!-- Checklist Item 4 (Pending) -->
+          <div data-cat="attraction" data-done="false" class="cl-item bg-light-surface-container-lowest rounded-md p-gutter-md border border-light-outline-variant shadow-sm flex items-center gap-gutter-md">
+            <button type="button" onclick="toggleDone(this)" aria-label="標記仙本那跳島浮潛為已完成" aria-pressed="false" class="w-6 h-6 rounded-full border-2 border-light-outline bg-transparent text-transparent flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">check</span>
+            </button>
+            <a href="../detail/AttractionDetail.html" class="flex items-center gap-gutter-md flex-1 min-w-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBdZ6VoO_GQK7_xzKdSPp9bihoJscRSLMnKnD_TC9frkaUl52E-YR0QiDfMKQxPgVxzn9DPHTT6YzAsi7drm-G3r_Yz-LuqBG1K6KkqsLPXUF8wQGe898JXqcg2NEYWcP4g4NF2JZfL22C8l1alunUXPeYEBcMbprOjPch4bfrcY4xrkDjDjZQKoGYqlX01mIqqmMuYbTQK5yx7Np6WXF4EZdX6JGMf_M0TRIAyrdTTWdod6tHVtsfF" alt="仙本那跳島行程" class="w-14 h-14 rounded-sm object-cover shrink-0" data-stitch-original-src="aed50adbfe858138===../../images/sabah_semporna.jpg">
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="px-gutter-xs py-0.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">景點</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">D2 · 仙本那</span>
+                </div>
+                <h3 class="cl-title font-title text-title-md text-light-on-surface mt-0.5" data-design-text-token="title-md">仙本那馬布島跳島浮潛</h3>
+              </div>
+            </a>
+          </div>
+
+          <!-- Checklist Item 5 (Pending) -->
+          <div data-cat="culture" data-done="false" class="cl-item bg-light-surface-container-lowest rounded-md p-gutter-md border border-light-outline-variant shadow-sm flex items-center gap-gutter-md">
+            <button type="button" onclick="toggleDone(this)" aria-label="標記馬里馬里文化村為已完成" aria-pressed="false" class="w-6 h-6 rounded-full border-2 border-light-outline bg-transparent text-transparent flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">check</span>
+            </button>
+            <a href="../detail/MariMariDetail.html" class="flex items-center gap-gutter-md flex-1 min-w-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_F6L9NJ34F1SV8bMZJULICNCrMtqMmzhIl-X_Pcu5mQbXbNzU0s_LwW1bmIoqR-1kt3yyVz5e7Ig01FGpdOPXRnM4ZRm13gh4KkeTP6VFSiZ_7xo7CiIEbYsAkaeRXDkP_LDV6d6LAvt1XgVvMkAzzNxH9pl5ZGN-qVdVt4HQ6dAQ1LBTvTn3S_7AWzOvBF3828v8N5Tcviz-uJ--wtrGf9WcgH3l4QFVtjG_d-QnExJSX-xcrYkD2fRa2FxN6A" alt="馬里馬里文化村" class="w-14 h-14 rounded-sm object-cover shrink-0" data-stitch-original-src="055234cb0a56c59c===../../images/sabah_culture_village.jpg">
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="px-gutter-xs py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">文化</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">D3 · 上午</span>
+                </div>
+                <h3 class="cl-title font-title text-title-md text-light-on-surface mt-0.5" data-design-text-token="title-md">馬里馬里原住民文化村</h3>
+              </div>
+            </a>
+          </div>
+
+          <!-- Checklist Item 6 (Pending) -->
+          <div data-cat="attraction" data-done="false" class="cl-item bg-light-surface-container-lowest rounded-md p-gutter-md border border-light-outline-variant shadow-sm flex items-center gap-gutter-md">
+            <button type="button" onclick="toggleDone(this)" aria-label="標記神山國家公園為已完成" aria-pressed="false" class="w-6 h-6 rounded-full border-2 border-light-outline bg-transparent text-transparent flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">check</span>
+            </button>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAOg7n3b_tgE1fQFrOPbG3BjteB5d0AQpXDzbwnkT0nKt43dz67Db9SgmB3bKzb7wsQiTnq3AgMPBayAVxXgD_dNJPW0wv9UMMn82vyYKSFYxpKSZJ_aFhXQ7nJlTF1gvlZPTLA4bcsJuOTdFmCpWyJFfxY9EF77uFCb_4RZ4rCazJAy1PalXIWw-yyDVpQy88I13NhtlRi5NIIDGbeYcxdSqmalQzYMnLOkayTYRVp3unJoTeWA8Ny" alt="神山國家公園" class="w-14 h-14 rounded-sm object-cover shrink-0" data-stitch-original-src="abb23d8b713875d4===../../images/sabah_kinabalu.jpg">
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="px-gutter-xs py-0.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">景點</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">D4 · 昆達山</span>
+              </div>
+              <h3 class="cl-title font-title text-title-md text-light-on-surface mt-0.5" data-design-text-token="title-md">神山牧場與樹冠吊橋</h3>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Tab Bar -->
+    <nav aria-label="主導覽列" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-sm">
+      <ul class="grid grid-cols-4 items-center">
+        <li>
+          <a href="../home/Home.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">首頁</span>
+          </a>
+        </li>
+        <li>
+          <a href="../overview/SabahOverview.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">explore</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">沙巴總覽</span>
+          </a>
+        </li>
+        <li>
+          <a href="#checklist" aria-current="page" class="flex flex-col items-center gap-0.5 text-light-primary relative">
+            <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">checklist</span>
+            <span id="nav-badge" class="absolute -top-0.5 right-5 min-w-[16px] h-4 px-1 rounded-full bg-light-error text-light-on-error font-mono text-label-sm flex items-center justify-center tabular-nums">6</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">我的清單</span>
+          </a>
+        </li>
+        <li>
+          <a href="../profile/MyProfile.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">我的</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+  </div>
+
+  <script>
+    function filterChecklist(cat, btn) {
+      document.querySelectorAll('.cl-chip').forEach(c => {
+        c.classList.remove('bg-light-primary', 'text-light-on-primary');
+        c.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant');
+      });
+      btn.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant');
+      btn.classList.add('bg-light-primary', 'text-light-on-primary');
+
+      document.querySelectorAll('.cl-item').forEach(item => {
+        if (cat === 'all' || item.getAttribute('data-cat') === cat) {
+          item.classList.remove('hidden');
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+    }
+
+    function toggleDone(btn) {
+      const item = btn.closest('.cl-item');
+      const title = item.querySelector('.cl-title');
+      const isDone = item.getAttribute('data-done') === 'true';
+
+      if (isDone) {
+        item.setAttribute('data-done', 'false');
+        btn.setAttribute('aria-pressed', 'false');
+        btn.classList.remove('bg-light-secondary', 'text-light-on-secondary');
+        btn.classList.add('border-2', 'border-light-outline', 'bg-transparent', 'text-transparent');
+        title.classList.remove('text-light-on-surface-variant', 'line-through');
+        title.classList.add('text-light-on-surface');
+      } else {
+        item.setAttribute('data-done', 'true');
+        btn.setAttribute('aria-pressed', 'true');
+        btn.classList.remove('border-2', 'border-light-outline', 'bg-transparent', 'text-transparent');
+        btn.classList.add('bg-light-secondary', 'text-light-on-secondary');
+        title.classList.remove('text-light-on-surface');
+        title.classList.add('text-light-on-surface-variant', 'line-through');
+      }
+      updateProgress();
+    }
+
+    function updateProgress() {
+      const items = document.querySelectorAll('.cl-item');
+      const done = document.querySelectorAll('.cl-item[data-done="true"]').length;
+      const pct = Math.round((done / items.length) * 100);
+      document.getElementById('header-count-pill').textContent = done + '/' + items.length + ' 已完成';
+      document.getElementById('progress-text').textContent = pct + '%';
+      document.getElementById('progress-bar').style.width = pct + '%';
+    }
+  </script>
+
+
+</body></html>

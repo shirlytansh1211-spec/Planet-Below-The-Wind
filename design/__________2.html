@@ -1,0 +1,653 @@
+<!DOCTYPE html><html lang="zh-TW"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>瘋夏猩球 · 我的</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="eca9a9838e408306===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-coral': '#E76F51',
+        'light-primary': '#005EA3',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0077CC',
+        'light-on-primary-container': '#FDFCFF',
+        'light-secondary': '#006D3D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#97F3B5',
+        'light-on-secondary-container': '#047240',
+        'light-tertiary': '#815100',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDDB8',
+        'light-on-tertiary-container': '#472A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#181C21',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#D7DAE1',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F3FB',
+        'light-surface-container': '#EBEEF5',
+        'light-surface-container-high': '#E6E8F0',
+        'light-surface-container-highest': '#E0E2EA',
+        'light-on-surface': '#181C21',
+        'light-surface-variant': '#DCE3F0',
+        'light-on-surface-variant': '#404752',
+        'light-outline': '#717783',
+        'light-outline-variant': '#C0C7D3',
+        'dark-primary': '#A1C9FF',
+        'dark-on-primary': '#00325A',
+        'dark-primary-container': '#0077CC',
+        'dark-on-primary-container': '#FDFCFF',
+        'dark-secondary': '#7ED99E',
+        'dark-on-secondary': '#00391D',
+        'dark-secondary-container': '#00703F',
+        'dark-on-secondary-container': '#94F0B2',
+        'dark-tertiary': '#FFB95F',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#A36700',
+        'dark-on-tertiary-container': '#FFFBFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101419',
+        'dark-on-background': '#E0E2EA',
+        'dark-surface': '#101419',
+        'dark-surface-dim': '#101419',
+        'dark-surface-bright': '#36393F',
+        'dark-surface-container-lowest': '#0B0E14',
+        'dark-surface-container-low': '#181C21',
+        'dark-surface-container': '#1C2025',
+        'dark-surface-container-high': '#272A30',
+        'dark-surface-container-highest': '#31353B',
+        'dark-on-surface': '#E0E2EA',
+        'dark-surface-variant': '#404752',
+        'dark-on-surface-variant': '#C0C7D3',
+        'dark-outline': '#8A919D',
+        'dark-outline-variant': '#404752',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:wght@400;700&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    body {
+      font-family: "Instrument Sans", "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+
+  <div class="max-w-md mx-auto min-h-screen bg-light-surface flex flex-col pb-24 relative">
+
+    <!-- Profile Hero Header -->
+    <header class="relative bg-light-primary text-light-on-primary px-page-margin pt-gutter-lg pb-gutter-xl overflow-hidden">
+      <div class="flex items-center justify-between mb-gutter-lg">
+        <div class="flex items-center gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBK9oAvU4X-8F0gcbJ1uj6FJe0opDsZM6ZHDrz5OAukKUK_SC0lU6hm6HRFoLwewHXIWoNJCPuuuSh86krZGhTLZcUllkp_76ewPNiBUj0FwuP6Wc5k2POT1-PRc_AsuXfYqYichDPumrDgaNuUMMVjVVxs_mJSwxOIqCOYdgMTC1955g--H4fa0-FBlzEQTV9AbhaMQN3XS-hVQQ3PAixZeAdx5DaUFJJ-L_UOKnCbF1Dd1mqb92Kv4v4" alt="瘋夏猩球 Logo" class="w-7 h-7 rounded-full object-cover bg-light-surface-container-lowest" data-stitch-original-src="89596ae26ece685d===../../uploads/logo-157d3e.png">
+          <span class="font-headline text-title-md text-light-on-primary" data-design-text-token="title-md">瘋夏猩球</span>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../support/CustomerSupport.html" aria-label="聯絡客服" class="w-8 h-8 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center hover:opacity-90 transition-opacity duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">support_agent</span>
+          </a>
+          <a href="../settings/Settings.html" aria-label="設定" class="w-8 h-8 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center hover:opacity-90 transition-opacity duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+          </a>
+          <a href="../notifications/Notifications.html" aria-label="通知" class="w-8 h-8 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center hover:opacity-90 transition-opacity duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCzCVl39zJbbNzTro40Mj4a2jQ7Vkh8l9H8d86FuhA6JrGYo_uWNPbZC4Zu-UBNtAGfgBA_PwdPg3xqdsFudjxpyYiTxeHhOepiJMvhDE0A9PCs2WYJmSMus9EcXdvA8qZODmwuQFwLjEUAbbNlYd9MYmV0U5Re2bh2mOrpQMy13xuyu-Z1heLM3BgKaN48MoVZW55AVTaxA_K0LoUt5AKTi8KCcgbJEi9_ezFGaq_hZdO-NUP8EGDzRRoVyxDj" alt="沙巴探索者頭像" class="w-16 h-16 rounded-full object-cover border-2 border-light-on-primary shadow-sm" data-stitch-original-src="f99661986becb661===../../images/sabah_avatar_traveler.jpg">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 class="font-headline text-headline-md text-light-on-primary" data-design-text-token="headline-md">風下探索家</h1>
+          <span class="inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm w-fit" data-design-text-token="label-sm">
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">verified</span>
+            沙巴旅遊達人
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin -mt-4 flex flex-col gap-gutter-lg relative z-10">
+
+      <!-- Stats Bar Card -->
+      <section aria-label="個人旅遊數據" class="bg-light-surface-container-lowest rounded-md p-gutter-lg shadow-sm border border-light-outline-variant grid grid-cols-4 text-center">
+        <a href="../checklist/MyChecklist.html" class="flex flex-col items-center gap-0.5">
+          <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">6</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">我的清單</span>
+        </a>
+        <div class="flex flex-col items-center gap-0.5">
+          <span class="font-headline text-headline-md text-light-secondary tabular-nums" data-design-text-token="headline-md">2</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">已完成</span>
+        </div>
+        <a href="../saved/SavedGuides.html" class="flex flex-col items-center gap-0.5 hover:opacity-80 transition-opacity">
+          <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">3</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">收藏攻略</span>
+        </a>
+        <a href="../history/BrowsingHistory.html" class="flex flex-col items-center gap-0.5 hover:opacity-80 transition-opacity">
+          <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">14</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">瀏覽足跡</span>
+        </a>
+      </section>
+
+      <!-- Travel Itinerary Planner with Mini-Calendar -->
+      <section aria-label="旅遊行程計畫" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">旅遊行程計畫</h2>
+          <button type="button" onclick="openAddPlanModal()" class="inline-flex items-center gap-0.5 px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">add</span>
+            <span data-design-text-token="label-sm">新增行程</span>
+          </button>
+        </div>
+
+        <div class="bg-light-surface-container-lowest rounded-md p-gutter-md shadow-sm border border-light-outline-variant flex flex-col gap-gutter-md">
+          <!-- Trip Summary Header -->
+          <div class="flex items-center gap-gutter-md pb-gutter-sm border-b border-light-outline-variant/60">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBdZ6VoO_GQK7_xzKdSPp9bihoJscRSLMnKnD_TC9frkaUl52E-YR0QiDfMKQxPgVxzn9DPHTT6YzAsi7drm-G3r_Yz-LuqBG1K6KkqsLPXUF8wQGe898JXqcg2NEYWcP4g4NF2JZfL22C8l1alunUXPeYEBcMbprOjPch4bfrcY4xrkDjDjZQKoGYqlX01mIqqmMuYbTQK5yx7Np6WXF4EZdX6JGMf_M0TRIAyrdTTWdod6tHVtsfF" alt="沙巴海島之旅" class="w-12 h-12 rounded-sm object-cover shrink-0" data-stitch-original-src="aed50adbfe858138===../../images/sabah_semporna.jpg">
+            <div class="flex-1 min-w-0">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">亞庇 + 仙本那 5天4夜</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">12月15日 - 12月19日 · 已含飯店與預約項目</p>
+            </div>
+          </div>
+
+          <!-- Compact Mini-Calendar (Dec 2026) -->
+          <div class="bg-light-surface-container-low rounded-sm p-gutter-sm flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between px-gutter-xs">
+              <span class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">2026年 12月</span>
+              <span class="inline-flex items-center gap-1 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                <span class="w-2 h-2 rounded-full bg-light-secondary inline-block"></span>
+                已有安排
+              </span>
+            </div>
+
+            <div class="grid grid-cols-7 text-center font-label text-label-sm text-light-on-surface-variant pt-gutter-xs">
+              <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+
+            <div class="grid grid-cols-7 gap-y-1 text-center" role="grid" aria-label="12月行程月曆">
+              <button type="button" onclick="selectDate(13, this)" class="cal-day h-9 rounded-full flex flex-col items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+                <span class="font-mono text-mono-sm tabular-nums">13</span>
+              </button>
+              <button type="button" onclick="selectDate(14, this)" class="cal-day h-9 rounded-full flex flex-col items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+                <span class="font-mono text-mono-sm tabular-nums">14</span>
+              </button>
+              <button type="button" onclick="selectDate(15, this)" aria-pressed="true" class="cal-day h-9 rounded-full flex flex-col items-center justify-center bg-light-primary text-light-on-primary shadow-sm">
+                <span class="font-mono text-mono-sm tabular-nums">15</span>
+                <span class="cal-dot w-1 h-1 rounded-full bg-light-on-primary"></span>
+              </button>
+              <button type="button" onclick="selectDate(16, this)" aria-pressed="false" class="cal-day h-9 rounded-full flex flex-col items-center justify-center text-light-on-surface hover:bg-light-surface-container">
+                <span class="font-mono text-mono-sm tabular-nums">16</span>
+                <span class="cal-dot w-1 h-1 rounded-full bg-light-secondary"></span>
+              </button>
+              <button type="button" onclick="selectDate(17, this)" aria-pressed="false" class="cal-day h-9 rounded-full flex flex-col items-center justify-center text-light-on-surface hover:bg-light-surface-container">
+                <span class="font-mono text-mono-sm tabular-nums">17</span>
+                <span class="cal-dot w-1 h-1 rounded-full bg-light-secondary"></span>
+              </button>
+              <button type="button" onclick="selectDate(18, this)" aria-pressed="false" class="cal-day h-9 rounded-full flex flex-col items-center justify-center text-light-on-surface hover:bg-light-surface-container">
+                <span class="font-mono text-mono-sm tabular-nums">18</span>
+                <span class="cal-dot w-1 h-1 rounded-full bg-light-secondary"></span>
+              </button>
+              <button type="button" onclick="selectDate(19, this)" aria-pressed="false" class="cal-day h-9 rounded-full flex flex-col items-center justify-center text-light-on-surface hover:bg-light-surface-container">
+                <span class="font-mono text-mono-sm tabular-nums">19</span>
+                <span class="cal-dot w-1 h-1 rounded-full bg-light-secondary"></span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Selected Date Header -->
+          <div class="flex items-center justify-between px-gutter-xs">
+            <span id="selected-date-label" class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">12月15日 · 亞庇行程</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">點擊上方日期切換</span>
+          </div>
+
+          <!-- Dec 15 Schedule -->
+          <div id="day-plan-15" class="day-plan flex flex-col gap-gutter-sm">
+            <div class="p-gutter-sm rounded-sm bg-light-surface-container-low flex items-start gap-gutter-sm">
+              <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">hotel</span>
+              </span>
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">飯店預訂 · 已確認</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">14:00 入住</span>
+                </div>
+                <p class="font-title text-title-md text-light-on-surface mt-0.5" data-design-text-token="title-md">亞庇香格里拉丹絨亞路度假飯店</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">海景雙人房 · 含雙人早餐 · 訂單 #SB8921</p>
+              </div>
+            </div>
+
+            <div class="p-gutter-sm rounded-sm bg-light-surface-container-low flex items-start gap-gutter-sm">
+              <span class="w-8 h-8 rounded-full bg-light-secondary text-light-on-secondary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">event_available</span>
+              </span>
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">預約項目 · 已出票</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">15:30 接駁</span>
+                </div>
+                <p class="font-title text-title-md text-light-on-surface mt-0.5" data-design-text-token="title-md">克里亞斯紅樹林長鼻猴螢火蟲</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">2位成人 · 含馬來下午茶與遊船晚餐</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dec 16 Schedule -->
+          <div id="day-plan-16" class="day-plan hidden flex-col gap-gutter-sm">
+            <div class="p-gutter-sm rounded-sm bg-light-surface-container-low flex items-start gap-gutter-sm">
+              <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">hotel</span>
+              </span>
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">飯店預訂 · 已確認</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">15:00 入住</span>
+                </div>
+                <p class="font-title text-title-md text-light-on-surface mt-0.5" data-design-text-token="title-md">仙本那卡帕萊水上屋度假村</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">全海景木屋 · 含碼頭快艇接駁與三餐</p>
+              </div>
+            </div>
+
+            <div class="p-gutter-sm rounded-sm bg-light-surface-container-low flex items-start gap-gutter-sm">
+              <span class="w-8 h-8 rounded-full bg-light-secondary text-light-on-secondary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">scuba_diving</span>
+              </span>
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">預約項目 · 已預約</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">08:30 出發</span>
+                </div>
+                <p class="font-title text-title-md text-light-on-surface mt-0.5" data-design-text-token="title-md">敦沙卡蘭海洋公園跳島浮潛</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">珍珠島 + 曼達布灣 · 含中文教練與浮潛裝備</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dec 17 Schedule -->
+          <div id="day-plan-17" class="day-plan hidden flex-col gap-gutter-sm">
+            <div class="p-gutter-sm rounded-sm bg-light-surface-container-low flex items-start gap-gutter-sm">
+              <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">hotel</span>
+              </span>
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">飯店預訂 · 已確認</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">14:00 入住</span>
+                </div>
+                <p class="font-title text-title-md text-light-on-surface mt-0.5" data-design-text-token="title-md">昆達山神山森林木屋民宿</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">山景陽台房 · 可直面神山日出</p>
+              </div>
+            </div>
+
+            <div class="p-gutter-sm rounded-sm bg-light-surface-container-low flex items-start gap-gutter-sm">
+              <span class="w-8 h-8 rounded-full bg-light-secondary text-light-on-secondary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">directions_car</span>
+              </span>
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">預約項目 · 已確認</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">09:30 出發</span>
+                </div>
+                <p class="font-title text-title-md text-light-on-surface mt-0.5" data-design-text-token="title-md">馬里馬里文化村 &amp; 奶牛牧場包車</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">中文司機兼導覽全天包車 · 含文化村門票</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Other Dates Fallback -->
+          <div id="day-plan-empty" class="day-plan hidden p-gutter-md rounded-sm bg-light-surface-container-low text-center flex-col items-center gap-gutter-xs">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">當天目前為自由活動日，尚無飯店或項目預約</span>
+            <button type="button" onclick="openAddPlanModal()" class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">+ 點擊新增行程</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- My Travel Tools -->
+      <section aria-label="沙巴旅行工具" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">旅行小工具</h2>
+        <div class="bg-light-surface-container-lowest rounded-md p-gutter-lg shadow-sm border border-light-outline-variant grid grid-cols-4 gap-gutter-sm text-center">
+          <a href="../offline/OfflineGuides.html" class="flex flex-col items-center gap-gutter-xs hover:opacity-85 transition-opacity">
+            <span class="w-10 h-10 rounded-md bg-light-primary-container/15 text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">download_for_offline</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">離線攻略</span>
+          </a>
+          <a href="../currency/CurrencyConverter.html" class="flex flex-col items-center gap-gutter-xs hover:opacity-85 transition-opacity">
+            <span class="w-10 h-10 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">currency_exchange</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">馬幣匯率</span>
+          </a>
+          <a href="../weather/SabahWeather.html" class="flex flex-col items-center gap-gutter-xs hover:opacity-85 transition-opacity">
+            <span class="w-10 h-10 rounded-md bg-light-tertiary-container text-light-on-tertiary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">wb_sunny</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">沙巴天氣</span>
+          </a>
+          <a href="../packing/PackingList.html" class="flex flex-col items-center gap-gutter-xs hover:opacity-85 transition-opacity">
+            <span class="w-10 h-10 rounded-md bg-light-primary-container/15 text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">luggage</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">行前清單</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Settings / Info List -->
+      <section aria-label="更多功能" class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-sm divide-y divide-light-outline-variant/60">
+        <a href="../support/CustomerSupport.html" class="w-full px-gutter-lg py-gutter-md flex items-center justify-between text-left hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <div class="flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">support_agent</span>
+            <div class="flex flex-col">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">線上客服 · 行程與預訂諮詢</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">有問題隨時找客服，提供繁體中文服務</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-xs">
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">線上</span>
+            <span class="material-symbols-outlined text-light-outline text-title-md" aria-hidden="true">chevron_right</span>
+          </div>
+        </a>
+        <a href="../phrasebook/MalayPhrasebook.html" class="w-full px-gutter-lg py-gutter-md flex items-center justify-between text-left hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <div class="flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">translate</span>
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">馬來語常用問候語小卡</span>
+          </div>
+          <span class="material-symbols-outlined text-light-outline text-title-md" aria-hidden="true">chevron_right</span>
+        </a>
+        <a href="../about/AboutApp.html" class="w-full px-gutter-lg py-gutter-md flex items-center justify-between text-left hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <div class="flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">info</span>
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">關於「瘋夏猩球」</span>
+          </div>
+          <span class="material-symbols-outlined text-light-outline text-title-md" aria-hidden="true">chevron_right</span>
+        </a>
+      </section>
+
+    </main>
+
+    <!-- Customer Support Modal -->
+    <div id="support-modal" role="dialog" aria-modal="true" aria-labelledby="support-title" class="hidden fixed inset-0 z-40 bg-dark-surface/60 flex items-end justify-center">
+      <div class="w-full max-w-md bg-light-surface-container-lowest rounded-t-xl p-gutter-lg flex flex-col gap-gutter-md shadow-lg">
+        <div class="flex items-center justify-between pb-gutter-sm border-b border-light-outline-variant/60">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">support_agent</span>
+            </span>
+            <div>
+              <h3 id="support-title" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">瘋夏猩球 · 線上客服</h3>
+              <p class="font-body text-body-sm text-light-secondary" data-design-text-token="body-sm">沙巴在地旅遊顧問 · 即時回覆</p>
+            </div>
+          </div>
+          <button type="button" onclick="closeSupportModal()" aria-label="關閉客服視窗" class="w-8 h-8 rounded-full bg-light-surface-container text-light-on-surface flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div id="support-messages" class="flex flex-col gap-gutter-sm">
+          <div class="p-gutter-md rounded-md bg-light-surface-container-low text-light-on-surface font-body text-body-sm">
+            哈囉！我是沙巴旅遊小幫手。無論是飯店入住、仙本那跳島船班，或是美食路線疑問，都可以隨時問我喔！
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-gutter-xs">
+          <button type="button" onclick="sendQuickFaq(&#39;仙本那跳島需要提前多久預約？&#39;)" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-primary font-label text-label-sm">仙本那跳島預約</button>
+          <button type="button" onclick="sendQuickFaq(&#39;亞庇飯店接送機怎麼安排？&#39;)" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-primary font-label text-label-sm">飯店接送安排</button>
+          <button type="button" onclick="sendQuickFaq(&#39;下雨天行程可以免費改期嗎？&#39;)" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-primary font-label text-label-sm">雨天改期政策</button>
+        </div>
+
+        <form onsubmit="sendSupportMsg(event)" class="flex items-center gap-gutter-sm pt-gutter-xs">
+          <input id="support-input" type="text" placeholder="輸入你想詢問的問題..." class="flex-1 px-gutter-md py-gutter-sm rounded-full bg-light-surface-container border border-light-outline-variant font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+          <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">送出</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Add Itinerary Item Modal -->
+    <div id="add-plan-modal" role="dialog" aria-modal="true" aria-labelledby="plan-modal-title" class="hidden fixed inset-0 z-40 bg-dark-surface/60 flex items-end justify-center">
+      <div class="w-full max-w-md bg-light-surface-container-lowest rounded-t-xl p-gutter-lg flex flex-col gap-gutter-md shadow-lg">
+        <div class="flex items-center justify-between pb-gutter-sm border-b border-light-outline-variant/60">
+          <h3 id="plan-modal-title" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">新增當日行程</h3>
+          <button type="button" onclick="closeAddPlanModal()" aria-label="關閉新增行程" class="w-8 h-8 rounded-full bg-light-surface-container text-light-on-surface flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <form onsubmit="addPlanItem(event)" class="flex flex-col gap-gutter-md">
+          <div class="flex gap-gutter-sm">
+            <select id="plan-type" aria-label="行程類型" class="px-gutter-md py-gutter-sm rounded-sm bg-light-surface-container border border-light-outline-variant font-body text-body-md text-light-on-surface">
+              <option value="hotel">飯店預訂</option>
+              <option value="activity">預約項目</option>
+            </select>
+            <input id="plan-time" type="text" placeholder="時間 (如 19:00)" class="w-32 px-gutter-md py-gutter-sm rounded-sm bg-light-surface-container border border-light-outline-variant font-body text-body-md text-light-on-surface">
+          </div>
+          <input id="plan-title" type="text" required placeholder="輸入飯店名稱或預約項目 (如 丹絨亞路看夕陽)" class="px-gutter-md py-gutter-sm rounded-sm bg-light-surface-container border border-light-outline-variant font-body text-body-md text-light-on-surface">
+          <input id="plan-note" type="text" placeholder="備註資訊 (如 已確認訂單 / 含接駁)" class="px-gutter-md py-gutter-sm rounded-sm bg-light-surface-container border border-light-outline-variant font-body text-body-md text-light-on-surface">
+          <button type="submit" class="w-full py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">儲存到當天行程</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Bottom Tab Bar -->
+    <nav aria-label="主導覽列" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-sm">
+      <ul class="grid grid-cols-4 items-center">
+        <li>
+          <a href="../home/Home.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">首頁</span>
+          </a>
+        </li>
+        <li>
+          <a href="../overview/SabahOverview.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">explore</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">沙巴總覽</span>
+          </a>
+        </li>
+        <li>
+          <a href="../checklist/MyChecklist.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change relative">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">checklist</span>
+            <span class="absolute -top-0.5 right-5 min-w-[16px] h-4 px-1 rounded-full bg-light-error text-light-on-error font-mono text-label-sm flex items-center justify-center tabular-nums">6</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">我的清單</span>
+          </a>
+        </li>
+        <li>
+          <a href="#profile" aria-current="page" class="flex flex-col items-center gap-0.5 text-light-primary">
+            <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">我的</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+  </div>
+
+  <script>
+    let currentDay = 15;
+    const dateLabels = {
+      13: '12月13日 · 自由活動',
+      14: '12月14日 · 自由活動',
+      15: '12月15日 · 亞庇行程',
+      16: '12月16日 · 仙本那行程',
+      17: '12月17日 · 神山行程',
+      18: '12月18日 · 亞庇自由行',
+      19: '12月19日 · 返程日'
+    };
+
+    function selectDate(day, btn) {
+      currentDay = day;
+      document.querySelectorAll('.cal-day').forEach(t => {
+        t.setAttribute('aria-pressed', 'false');
+        t.classList.remove('bg-light-primary', 'text-light-on-primary', 'shadow-sm');
+        t.classList.add('text-light-on-surface', 'hover:bg-light-surface-container');
+        const dot = t.querySelector('.cal-dot');
+        if (dot) {
+          dot.classList.remove('bg-light-on-primary');
+          dot.classList.add('bg-light-secondary');
+        }
+      });
+      btn.setAttribute('aria-pressed', 'true');
+      btn.classList.remove('text-light-on-surface', 'text-light-on-surface-variant', 'hover:bg-light-surface-container');
+      btn.classList.add('bg-light-primary', 'text-light-on-primary', 'shadow-sm');
+      const activeDot = btn.querySelector('.cal-dot');
+      if (activeDot) {
+        activeDot.classList.remove('bg-light-secondary');
+        activeDot.classList.add('bg-light-on-primary');
+      }
+
+      const labelEl = document.getElementById('selected-date-label');
+      if (labelEl) labelEl.textContent = dateLabels[day] || ('12月' + day + '日');
+
+      document.querySelectorAll('.day-plan').forEach(p => {
+        p.classList.add('hidden');
+        p.classList.remove('flex');
+      });
+      const activePlan = document.getElementById('day-plan-' + day) || document.getElementById('day-plan-empty');
+      if (activePlan) {
+        activePlan.classList.remove('hidden');
+        activePlan.classList.add('flex');
+      }
+    }
+
+    function openSupportModal() {
+      document.getElementById('support-modal').classList.remove('hidden');
+    }
+    function closeSupportModal() {
+      document.getElementById('support-modal').classList.add('hidden');
+    }
+    function appendSupportBubble(text, isUser) {
+      const box = document.getElementById('support-messages');
+      const div = document.createElement('div');
+      div.className = isUser
+        ? 'self-end p-gutter-md rounded-md bg-light-primary text-light-on-primary font-body text-body-sm max-w-[85%]'
+        : 'p-gutter-md rounded-md bg-light-surface-container-low text-light-on-surface font-body text-body-sm max-w-[85%]';
+      div.textContent = text;
+      box.appendChild(div);
+    }
+    function sendQuickFaq(q) {
+      appendSupportBubble(q, true);
+      setTimeout(() => {
+        appendSupportBubble('已收到您的詢問：「' + q + '」。通常提前 24 小時可免費調整，如需專人協助請提供訂單編號，沙巴客服專員將立即為您處理。', false);
+      }, 250);
+    }
+    function sendSupportMsg(e) {
+      e.preventDefault();
+      const input = document.getElementById('support-input');
+      const val = input.value.trim();
+      if (!val) return;
+      input.value = '';
+      sendQuickFaq(val);
+    }
+
+    function openAddPlanModal() {
+      document.getElementById('add-plan-modal').classList.remove('hidden');
+    }
+    function closeAddPlanModal() {
+      document.getElementById('add-plan-modal').classList.add('hidden');
+    }
+    function addPlanItem(e) {
+      e.preventDefault();
+      const type = document.getElementById('plan-type').value;
+      const time = document.getElementById('plan-time').value.trim() || '待定';
+      const title = document.getElementById('plan-title').value.trim();
+      const note = document.getElementById('plan-note').value.trim() || '已新增至行程';
+      if (!title) return;
+
+      const isHotel = type === 'hotel';
+      const container = document.getElementById('day-plan-' + currentDay);
+      const card = document.createElement('div');
+      card.className = 'p-gutter-sm rounded-sm bg-light-surface-container-low flex items-start gap-gutter-sm';
+      card.innerHTML =
+        '<span class="w-8 h-8 rounded-full ' + (isHotel ? 'bg-light-primary text-light-on-primary' : 'bg-light-secondary text-light-on-secondary') + ' flex items-center justify-center shrink-0">' +
+          '<span class="material-symbols-outlined text-body-md" aria-hidden="true">' + (isHotel ? 'hotel' : 'event_available') + '</span>' +
+        '</span>' +
+        '<div class="flex-1 min-w-0">' +
+          '<div class="flex items-center justify-between gap-gutter-xs">' +
+            '<span class="font-label text-label-sm ' + (isHotel ? 'text-light-primary' : 'text-light-secondary') + '">' + (isHotel ? '飯店預訂' : '預約項目') + '</span>' +
+            '<span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">' + time + '</span>' +
+          '</div>' +
+          '<p class="font-title text-title-md text-light-on-surface mt-0.5"></p>' +
+          '<p class="font-body text-body-sm text-light-on-surface-variant"></p>' +
+        '</div>';
+      card.querySelector('p.font-title').textContent = title;
+      card.querySelector('p.font-body').textContent = note;
+      if (container) container.appendChild(card);
+
+      document.getElementById('plan-title').value = '';
+      document.getElementById('plan-note').value = '';
+      document.getElementById('plan-time').value = '';
+      closeAddPlanModal();
+    }
+  </script>
+
+
+</body></html>

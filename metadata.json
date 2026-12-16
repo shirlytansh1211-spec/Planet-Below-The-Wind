@@ -1,0 +1,6 @@
+{
+  "name": "瘋夏猩球 · Planet below the wind",
+  "description": "沙巴旅遊全攻略 — 探索亞庇、仙本那跳島、神山國家公園、道地南洋美食與個人行程規劃。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
